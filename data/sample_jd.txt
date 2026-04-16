@@ -1,0 +1,1 @@
+We are looking for a Software Engineering Intern with strong skills in Python, SQL, machine learning, NLP, Docker, AWS, and Git. Experience with APIs, Linux, and Streamlit is a plus.
